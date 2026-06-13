@@ -1,0 +1,4 @@
+export const WORDS = [
+  'E17240KQ95T4WTH1',
+  'E1725P6MLFWMBH68',
+];
